@@ -1,0 +1,45 @@
+Next Word Predictor
+========================================================
+A Shiny app for next-word prediction
+
+Coursera Data Science Capstone
+
+autosize: true
+
+Algorithm
+========================================================
+
+The app uses a backoff n-gram model:
+
+- Clean input by lowercasing text and removing punctuation
+- Try a trigram match using the last two words
+- If unavailable, back off to a bigram match using the last word
+- If still unavailable, return the most common unigram
+
+This keeps prediction fast, transparent, and robust.
+
+App Workflow
+========================================================
+
+Users type an English phrase into the text box and press **Predict next word**.
+
+The app returns:
+
+- A single predicted word
+- The model level used
+- The matched context
+- A simple confidence estimate
+
+Experience
+========================================================
+
+The experience is simple: enter text, click once, and receive an immediate next-word suggestion.
+
+The interface is intentionally lightweight so the prediction is the focus. It loads quickly, accepts multi-word phrases, and always returns a result through the fallback model.
+
+Startup Value
+========================================================
+
+This product demonstrates the core idea behind mobile keyboard prediction: combine text cleaning, n-gram frequencies, and graceful fallback into an interactive data product.
+
+The approach is explainable, practical, and easy to improve with a larger training corpus, smoothing, and top-three suggestions.

@@ -1,0 +1,6 @@
+shiny-out.log
+shiny-err.log
+rsconnect/
+.Rproj.user/
+.Rhistory
+.RData
