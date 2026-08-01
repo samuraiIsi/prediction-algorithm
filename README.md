@@ -6,6 +6,11 @@ This project contains the Coursera Data Science Capstone final submission files.
 
 These are the two public links submitted for the Coursera final project:
 
+- **Top-three Shiny app:** https://img-mgt.shinyapps.io/prediction-algorithm-top-three/
+  - Interactive data product that accepts a multi-word phrase and returns one, two, or three ranked next-word predictions with probabilities.
+- **Top-three RPubs slide deck:** https://rpubs.com/Isi/prediction-top-three
+  - Five-slide presentation describing the app, the prediction algorithm, prototype performance, and the user experience.
+
 - **Shiny app:** https://img-mgt.shinyapps.io/prediction-algorithm/
   - Interactive data product that accepts a multi-word phrase and predicts the next word.
 - **RPubs slide deck:** https://rpubs.com/Isi/prediction-algorithm

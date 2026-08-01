@@ -1,0 +1,65 @@
+﻿Top Three Next Word Predictor
+========================================================
+author: Isi
+
+Coursera Data Science Capstone | August 2026
+
+A lightweight Shiny product that turns a phrase into ranked next-word suggestions.
+
+Product Opportunity
+========================================================
+
+**Type faster. Keep the user in control.**
+
+- Accepts any multi-word English phrase
+- Lets the user request **1, 2, or 3** suggestions
+- Ranks each candidate and displays an estimated probability
+- Works in a browser through a responsive Shiny interface
+
+**Product value:** one prediction is an answer; three ranked predictions are a useful choice.
+
+How the Model Works
+========================================================
+left: 58%
+
+1. Normalize and tokenize the phrase
+2. Match the last two words against trigrams
+3. Back off to bigrams when context is sparse
+4. Fill remaining positions using unigram frequency
+5. Weight, rank, deduplicate, and normalize candidate scores
+
+***
+
+**Probability pipeline**
+
+`conditional frequency`
+
+× `backoff weight`
+
+? `normalized displayed probability`
+
+Prototype Performance
+========================================================
+
+- **3** backoff levels: trigram, bigram, unigram
+- **1, 2, or 3** selectable ranked predictions
+- Precomputed n-gram tables keep prediction lightweight
+- Compact model data supports fast loading and deployment
+- Approximately **6 ms per prediction** in a local 1,000-call benchmark
+- Graceful fallback ensures a result for unfamiliar input
+
+The architecture is optimized for responsiveness and can replace the prototype corpus with a production-scale model.
+
+Try the Product
+========================================================
+
+**Three steps:** choose the number of suggestions, enter a phrase, and press **Predict next words**.
+
+[Launch the live Shiny app](https://img-mgt.shinyapps.io/prediction-algorithm-top-three/)
+
+The interface returns ranked cards containing the word and its percentage.
+
+**Why invest in the next iteration?** Larger training data, held-out accuracy evaluation, interpolated probabilities, slang handling, and personalization can improve relevance while preserving the same fast interface.
+
+
+
